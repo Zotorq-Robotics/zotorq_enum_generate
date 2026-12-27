@@ -1,0 +1,14 @@
+version: 1
+namespace: service_a
+
+# 顶层 key 即生成的枚举名（C++ enum class / Python IntEnum）。
+# type 决定 C++ 底层整数类型与取值校验范围，支持 int8/uint8/.../int64/uint64。
+api_id:
+  type: int64
+  items:
+    - name: CREATE
+      value: 1001
+      desc: 创建资源
+    - name: DELETE
+      value: 1002
+      desc: 删除资源

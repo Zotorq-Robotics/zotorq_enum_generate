@@ -1,0 +1,17 @@
+version: 1
+namespace: local
+
+# 单文件模式：被引用段 severity 与引用它的段 event 在同一文件中
+severity:
+  type: uint8
+  items:
+    - {name: LOW, value: 1, desc: 低}
+    - {name: HIGH, value: 2, desc: 高}
+
+event:
+  type: int16
+  attributes:
+    severity: {ref: severity}
+  items:
+    - {name: OPEN, value: 10, desc: 打开, severity: LOW}
+    - {name: JAM, value: 20, desc: 卡滞, severity: HIGH}

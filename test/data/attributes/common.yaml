@@ -1,0 +1,15 @@
+version: 1
+namespace: common
+
+# 被引用段：只含名称与取值，不声明属性
+level:
+  type: uint8
+  items:
+    - {name: INFO, value: 1, desc: 提示}
+    - {name: SHUTDOWN, value: 4, desc: 停机}
+
+action:
+  type: uint8
+  items:
+    - {name: RECORD, value: 1, desc: 仅记录}
+    - {name: DAMP, value: 4, desc: 阻尼}

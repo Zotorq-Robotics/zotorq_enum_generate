@@ -1,0 +1,11 @@
+version: 1
+namespace: service_b
+
+# 顶层 key 即生成的枚举名（C++ enum class / Python IntEnum）。
+# type 决定 C++ 底层整数类型与取值校验范围，支持 int8/uint8/.../int64/uint64。
+api_id:
+  type: int64
+  items:
+    - name: QUERY
+      value: 1101
+      desc: 查询状态

@@ -1,0 +1,28 @@
+version: 1
+namespace: common
+
+# 顶层 key 即生成的枚举名（C++ enum class / Python IntEnum）。
+# type 决定 C++ 底层整数类型与取值校验范围，支持 int8/uint8/.../int64/uint64。
+api_id:
+  type: int64
+  items:
+    - name: UNKNOWN
+      value: -1
+      desc: 保留值，非法接口
+
+# 通用错误码，各服务共用
+code:
+  type: int32
+  items:
+    - name: UNKNOWN
+      value: -1
+      desc: 未设置或未知错误码
+    - name: OK
+      value: 0
+      desc: 成功
+    - name: API_NOT_IMPLEMENTED
+      value: 3203
+      desc: 接口未实现
+    - name: INVALID_PARAM
+      value: 3204
+      desc: 参数非法

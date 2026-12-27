@@ -1,0 +1,10 @@
+version: 1
+namespace: beta
+
+fault:
+  type: int32
+  attributes:
+    level: {ref: level}
+    action: {ref: action}
+  items:
+    - {name: STALE, value: 2201001, desc: 数据过期, level: SHUTDOWN, action: DAMP}

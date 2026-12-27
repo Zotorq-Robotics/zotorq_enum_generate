@@ -1,0 +1,20 @@
+version: 1
+namespace: alpha
+
+# 声明属性的段，被引用段在另一文件 common.yaml 中
+fault:
+  type: int32
+  attributes:
+    level:
+      ref: level
+    action:
+      ref: action
+  items:
+    - {name: STALE, value: 2101001, desc: 数据过期, level: SHUTDOWN, action: DAMP}
+    - {name: SLOW, value: 2107003, desc: 耗时偏长, level: INFO, action: RECORD}
+
+# 同一文件中不声明属性的段，生成内容与扩展前相同
+phase:
+  type: uint8
+  items:
+    - {name: IDLE, value: 0, desc: 空闲}
